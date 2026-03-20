@@ -1,0 +1,79 @@
+body {
+  background-image: url(images/Untitled-1.png);
+}
+
+
+
+header {
+    display: block;
+    background-color: #fed96a;
+    width: 100%;
+    padding: 70px 10px 100px 10px;
+    padding-bottom: 25px;
+    justify-content: center;
+}
+
+
+
+h1 {
+    font-family: "Pacifico";
+    font-size: 40px;
+    text-align: center;
+}
+
+h2 {
+   font-family: "Open Sans", sans-serif;
+   text-align: center;
+   font-style: italic;
+}
+
+
+#title {
+  font-family: "Pacifico";
+  font-size: 30px;
+}
+
+#caption {
+  font-style: italic;
+  font-size: 10px;
+}
+
+#desc {
+  font-family: "Open Sans", sans-serif;
+  font-size: 15px;
+}
+
+.image-row {
+display: flex;
+gap: 10px;
+justify-content: center;
+}
+
+.image-row img {
+width: 310px;
+height: auto;
+
+align-items: center;
+}
+
+.text-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.button4 {
+  background-color: #ffc800; color: black;
+} 
+
+.button5 {
+  background-color: #ffc800; color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} 
+
+#wondering {
+  width: 12px;
+  height: auto;
+  box-shadow: #ffc800;
+}
